@@ -27,21 +27,19 @@ It does not contain a working device or shipped app. Anyone considering taking t
 
 ```
 safesip/
-├── docs/                 # Whitepaper, market analysis, regulatory notes
-├── business/             # Pitch deck, financial model, go-to-market
-├── hardware/
-│   ├── schematics/       # Circuit diagrams for the detection module
-│   └── firmware/         # Embedded code for the sensor MCU
-├── app/
-│   ├── ios/              # Reference iOS scaffold (SwiftUI)
-│   ├── android/          # Reference Android scaffold (Kotlin/Compose)
-│   └── shared/           # Shared API contracts and types
-├── ml/
-│   ├── training/         # Spectral-signature classifier training
-│   ├── inference/        # On-device inference wrapper
-│   └── data/             # Synthetic and reference spectral data
-└── scripts/              # Build and dev utilities
+├── docs/
+│   └── WHITEPAPER.md     # Concept whitepaper
+├── business/
+│   └── README.md         # Index of competition artifacts (not published here)
+├── hardware/             # (empty)
+├── app/                  # (empty)
+├── ml/                   # (empty)
+└── scripts/              # (empty)
 ```
+
+The `hardware/`, `app/`, and `ml/` trees are placeholders. No schematics, firmware, application
+code, or trained models exist in this repository -- consistent with the concept status described
+above.
 
 ## Recognition
 
